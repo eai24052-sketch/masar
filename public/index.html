@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسار | النقل العام</title>
+<meta name="description" content="خطط رحلتك وشاهد حركة الحافلات على الخريطة.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="مسار | النقل العام">
+<meta property="og:description" content="خطط رحلتك وشاهد حركة الحافلات على الخريطة.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<main class="layout">
+  <aside>
+    <h1>مسار</h1>
+    <form id="plan">
+      <label class="field"><span>من</span><select name="from"></select></label>
+      <button type="button" class="swap" aria-label="بدّل البداية والوصول">⇅</button>
+      <label class="field"><span>إلى</span><select name="to"></select></label>
+    </form>
+    <div class="trip" role="status"></div>
+  </aside>
+  <section class="plan"><svg viewBox="0 0 1000 600" role="group" aria-label="خريطة الخطوط"></svg></section>
+</main>
+<section class="below">
+  <div data-in><h2>حالة الخطوط الآن</h2><ul class="lines"></ul></div>
+  <form id="note" data-in><h2>اكتب للإدارة</h2>
+    <label class="field"><span>الخط</span><select name="line"></select></label><label class="field"><span>الموضوع</span><select name="kind"></select></label>
+    <label class="field"><span>ملاحظتك</span><textarea name="note" rows="3" minlength="5" maxlength="300" required></textarea></label><button class="btn">أرسل الملاحظة</button><p class="done" role="status"></p></form>
+</section>
+<footer class="notice">
+  <p>موقع تجريبي من أعمال <a href="https://eai24052-sketch.github.io/cv/">مالك الاشتر مازن</a>، لا يمثل أي جهة رسمية. البيانات افتراضية وتتجدد يومياً، فلا تكتب معلومات شخصية حقيقية.</p>
+  <p><a href="/staff">دخول الموظفين</a> · <a href="https://github.com/eai24052-sketch/masar">الكود على GitHub</a></p>
+</footer>
+</body>
+</html>
